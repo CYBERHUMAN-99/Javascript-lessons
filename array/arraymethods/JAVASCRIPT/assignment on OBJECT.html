@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ASSIGNMENT ON OBJECT</title>
+  </head>
+  <body>
+    <script>
+      // let school = {
+      //   name: "Mr John",
+      //   number_of_buildings: 10,
+      //   teacher: "Mr ben",
+      //   students: 21,
+      // };
+      // let founder = {
+      //   founder: "Mr adam",
+      //   occupation: "teacher",
+      //   relationship_status: "Married",
+      // };
+
+      // console.log(founder.founder);
+      // console.log(founder.occupation);
+      // console.log(founder.relationship_status);
+
+      // console.log(school.name);
+      // console.log(school.teacher);
+      // console.log(school.students);
+      // console.log(school.number_of_buildings);
+
+      //   assignment on array of obejcts
+
+      // function oddNumbers() {
+      //   let even [1, 3, 5, 7, 9, 11, 15];
+      //   const even = arr[Symbol.iterator]();
+      //   console.log(arrIter.next(1).value); // a
+      //   console.log(arrIter.next(1).value); // b
+      //   console.log(arrIter.next(1).value); // c
+      //   console.log(arrIter.next(1).value); // d
+      //   console.log(arrIter.next(1).value); // e
+      //   console.log(arrIter.next(1).value); //
+      //   console.log();
+      // }
+      // oddNumbers();
+
+      // ----------------ASSIGNMENT ON OBJECT 2-------------------------------
+
+      // five instances or object of students with properties:they should have first name,last name, ismale,each students will have five subject with scores
+      // --------------------------------------------------------------------------------------------------------------
+      function details(a, b, c, d) {
+        this.firstname = a;
+        this.lastName = b;
+        this.isMale = c;
+        this.scores = d;
+        // const student5 = new details("ricky", "nicky", true, 79);
+      }
+      const student1 = new details("Max", "John", true, 80);
+      const student2 = new details("billy", "thunderman", true, 70);
+      const student3 = new details("bruce", "wayne", true, 90);
+      const student4 = new details("ella", "anderson", false, 85);
+
+      console.log(student1.firstname);
+      console.log(student1.lastName);
+      console.log(student1.isMale);
+      console.log(student1.scores);
+
+      // details(a, b, c, d);
+
+      //          let myself ={
+      //           firstName: "Divine",
+      // lastName: "Egenti",
+      // age: 21,
+      // occupation: "student",
+
+      //           student1:{firstName:"john", lastName: "max", true, 80}
+      //         student2:{firstName:"billy", lastName: "thunderman", true, 70 }
+      //         student3:{firstName:"bruce", lastName: "wayne", true, 90 }
+      //         student4:{firstName:"ella", lastName: "anderson", false, 95 }
+      //       }
+    </script>
+  </body>
+</html>

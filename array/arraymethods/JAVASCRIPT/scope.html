@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //   // GLOBAL SCOPE
+      //   let carName = "Volvo"; // code here can use carName
+
+      // FUNCTION SCOPE
+      //   function myFunction() {
+      //     // code here can also use carName
+      //     console.log(carName);
+      //   }
+
+      function myFunction() {
+        let carName = "Volvo"; // Function Scope // the carName is only accessable to the codes within this function
+        console.log(carName);
+      }
+
+      // BLOCK SCOPE
+      {
+        let carName = `spider`;
+        // the carNameis only accessible to the code within this block
+        // it can been seen in if and for loop statements, classes etc
+        console.log(carName);
+      }
+
+      myFunction();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>ELSE IF STATEMENTS</title>
+  </head>
+  <body>
+    <h2>ELSE IF STATEMENTS</h2>
+  </body>
+  <script>
+    //  Grading for school
+    //   A = 70 and above
+    //   B = 60 and 69
+    //   C = 50 and 59
+    //   D = 40 and 49
+    //   E = 30 and 39
+    //   F - 20 and below
+
+    let score = prompt("what is your score?");
+    let grade;
+    if (score >= 70) {
+      alert((grade = "A " + "(excellent)"));
+    } else if (score >= 60) {
+      alert((grade = "B"));
+    } else if (score >= 50) {
+      alert((grade = "C"));
+    } else if (score >= 40) {
+      alert((grade = "D"));
+    } else if (score >= 30) {
+      alert((grade = "E"));
+    } else {
+      alert((grade = "F"));
+    }
+
+    console.log(grade);
+  </script>
+</html>

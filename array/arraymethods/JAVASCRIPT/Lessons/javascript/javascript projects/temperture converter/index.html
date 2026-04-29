@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <section>
+        <h1>Thermometer </h1>
+
+        <p><input type="number" id="numberbox" value="0"></p>
+        <p>
+            <input type="radio" name="unit" id="tofah">
+            <label for="tofah">Celsius ➡ Fahrenheit</label>
+        </p>
+        <p>
+            <input type="radio" name="unit" id="toCels">
+            <label for="toCels">Fahrenheit ➡ Celsius</label>
+        </p>
+
+        <button  onclick="convert()">Convert</button>
+
+        <aside id="result"></aside>
+    </section>
+</body>
+</html>

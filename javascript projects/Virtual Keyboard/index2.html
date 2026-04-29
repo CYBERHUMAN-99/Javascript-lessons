@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <title>Document</title>
+    <!-- <script defer src="script2.js"></script> -->
+</head>
+
+<!-- script  is under -->
+<!-- It is not reponsive so use laptop to check when I have time or when I come on friday I will make it responsive -->
+<style>
+    *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    background:linear-gradient(to  left  , rgba(221, 209, 34, 0.233) 0 50%,   rgba(32, 32, 30, 0.945)50% 100% );
+    background-size: cover;
+}
+header{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform:uppercase;  
+    color: rgb(221, 221, 144); 
+    margin-top: 50px;
+}
+header span{
+    color: rgba(32, 32, 30, 0.945) ;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    margin-top: 30px;
+    background-color: rgba(0,0,0,0.6);
+    background-size: cover;
+    padding: 15px;
+    height: fit-content;
+    width: fit-content;
+    background-color: rgb(123, 153, 153);
+    border: 2px solid black;
+    box-shadow: 5px 5px 10px rgba(24, 24, 24, 0.897) , -5px -5px 5px rgb(124, 110, 110) ;
+}
+
+section{
+    display: flex;
+    gap: 10px;
+}
+
+section >article , section >label , div{
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    box-shadow: 5px 5px 10px rgb(8, 8, 8) , -5px -5px 10px rgb(226, 226, 226) ;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+section>article:active , section >label:active, div:active {
+    box-shadow: -2px -2px 4px rgb(24, 23, 23);
+}
+#output{
+    height: 150px;
+    width: 800px;
+    font-size: 2rem;
+    border: 1px solid black;
+    font-weight: bold;
+    background-color: rgb(221, 231, 202);
+    margin-bottom: 15px;
+}
+section input{
+    display: none;
+}
+section label{
+    width: 100%;
+    height: 100%;
+}
+section input:checked + label{
+    background-color:burlywood;
+}
+#space{
+    width: 200px;
+    text-align: center;
+}
+</style>
+<body>
+    <header>
+        <h1>Beautiful <span>Keyboard</span></h1>
+    </header>
+
+    <main>
+        <textarea id="output"></textarea>
+
+        <section class="sec1">
+            <article id="minussign">-</article>
+            <article id="n1">1</article>
+            <article id="n2">2</article>
+            <article id="n3">3</article>
+            <article id="n4">4</article>
+            <article id="n5">5</article>
+            <article id="n6">6</article>
+            <article id="n7">7</article>
+            <article id="n8">8</article>
+            <article id="n9">9</article>
+            <article id="n0">0</article>
+            <article id="fullstop">.</article>
+            <article id="equalto">=</article>
+            <div id="backspace">Backspace</article>
+        </section>
+
+        <section class="sec2">
+            <div id="tab">tab</div>
+            <article id="q">Q</article>
+            <article id="w">W</article>
+            <article id="e">E</article>
+            <article id="r">R</article>
+            <article id="t">T</article>
+            <article id="y">Y</article>
+            <article id="u">U</article>
+            <article id="i">I</article>
+            <article id="o">O</article>
+            <article id="p">P</article>
+            <article id="block1">[</article>
+            <article id="block2">]</article>
+            <article id="colon1">:</article>
+            <article id="backwardslash">\</article>
+        </section> 
+
+        <section class="sec3">
+            <input type="checkbox" name="caps" id="caps">
+                <label for="caps" >Caps</label>
+            <article id="a">A</article>
+            <article id="s">S</article>
+            <article id="d">D</article>
+            <article id="f">F</article>
+            <article id="g">G</article>
+            <article id="h">H</article>
+            <article id="j">J</article>
+            <article id="k">K</article>
+            <article id="l">L</article>
+            <article id="snake">~</article>
+            <article id="semicolon">;</article>
+            <article id="airmark">'</article>
+            <div id="enterbtn">Enter</div>
+        </section>
+
+        <section class="sec4">
+            <article id="exclamation">!</article>
+            <article id="atsymbol">@</article>
+            <article id="z">Z</article>
+            <article id="x">X</article>
+            <article id="c">C</article>
+            <article id="v">V</article>
+            <article id="b">B</article>
+            <article id="n">N</article>
+            <article id="m">M</article>
+            <article id="airmark2">`</article>
+            <article id="codeb1"><</article>
+            <article id="codeb2">></article>
+            <article id="questionmark">?</article>
+            <article id="forwardslash">/</article>
+            <article id="comma">,</article>
+        </section>
+
+        <section class="sec5">
+            <article id="hashtag">#</article>
+            <article id="dollarsign">$</article>
+            <article id="modulussign">%</article>
+            <article id="catarate">^</article>
+            <article id="andsign">&</article>
+            <article id="astericks">*</article>
+            <div id="space"> </div>
+            <article id="circleb">()</article>
+            <article id="underscore">_</article>
+            <article id="plussign">+</article>
+            <article id="curlyb">{}</article>
+            <article id="slash">|</article>
+        </section>
+    </main>
+</body>
+
+<script>
+    const bottons = document.querySelectorAll("article")
+const output = document.querySelector("textarea")
+let chars;
+
+const backspace = document.querySelector("#backspace")
+const space = document.querySelector("#space")
+const caps = document.querySelector("#caps")
+const tab = document.querySelector("#tab")
+const enterbtn = document.querySelector("#enterbtn")
+
+bottons.forEach(btn => {
+    btn.addEventListener("click" , () =>{
+    if(caps.checked){
+        output.value += btn.textContent.toUpperCase()
+        chars = output.value.split("")
+        console.log(chars)
+    }
+    else{
+        output.value += btn.textContent.toLowerCase()
+        chars = output.value.split("")
+        console.log(chars)
+    }
+    })
+})
+
+backspace.addEventListener("click" , () =>{
+  chars.pop()
+  output.value = chars.join("")  
+  console.log(chars) 
+})
+
+space.addEventListener("click" , () => {
+    chars.push(" ")
+    output.value = chars.join("")  
+    console.log(chars) 
+})
+
+tab.addEventListener("click" , () => {
+    chars.push("     ")
+    output.value = chars.join("")  
+    console.log(chars) 
+})
+
+enterbtn.addEventListener("click" , () => {
+    output.value += `\n`
+    console.log(chars) 
+})
+</script>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //   function evenNumbers() {
+      //     let incremental = 0;
+      //     let even = [2, 4, 6, 8, 10, 12];
+
+      //     for (let i = even[0]; i <= even.length + 1; i++) {
+      //       even[incremental] = even[incremental] + 1;
+      //       incremental++;
+      //       console.log("Even number " + incremental + " is " + even);
+      //     }
+
+      //     // let a = 1;
+      //     // for (let b = 1; b < 13; b++) {
+      //     //   console.log(a);
+      //     //   a += 2;
+      //     // }
+      //   }
+      //   evenNumbers();
+
+      //   FOR IN
+
+      function evenNumbers() {
+        let even = [2, 4, 6, 8, 10, 12];
+        for (const index in even) {
+          even[index] = even[index] + 1;
+        }
+        console.log(even);
+      }
+      evenNumbers();
+    </script>
+  </body>
+</html>
